@@ -15,7 +15,7 @@ AI & Systems Architect with 5+ years of engineering high-load backend infrastruc
 <br>
 
 <div>
-  <img src="./assets/images/capy.png" align="left" width="200px">
+  <img src="./assets/images/capy-pixel.gif" align="left" width="270px">
   <p align="right">
 
    &nbsp;
